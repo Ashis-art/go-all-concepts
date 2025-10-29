@@ -1,0 +1,6 @@
+syntax = "proto3";
+
+package greet;
+option go_package = "go-udemy/greet/greetpb;greetpb";
+
+service GreetService {}
